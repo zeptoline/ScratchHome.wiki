@@ -1,3 +1,5 @@
 Bienvenu sur le Wiki de ScratchHome
 
 https://github.com/zeptoline/ScratchHome/wiki/Comment-utiliser-Scratch-Home[Comment utiliser ScratchHome]
+
+https://github.com/zeptoline/ScratchHome/blob/master/rapport/Rapport-SweetUp_ScratchHome-Groupe_J.pdf[Rapport du projet]
